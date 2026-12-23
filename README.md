@@ -34,7 +34,7 @@ If `.github/workflows/build.yml` did not upload (hidden folder), use *Add file >
 
 ## Notes
 
-* This addon reuses the rigs, animation clips and sounds of Yami (Patri, with a customized light katana), Noelle (Solene) and Luck (Magna, no shoes, gauntlets only in Soul Chain / Anti-Magic) with new
+* This addon reuses the rigs, animation clips and sounds of Yami (Patri, with a customized light katana), Noelle (Solene) and Luck (Magna: no shoes, no thunder-god gloves, glowing fire knuckle bars only during Soul Chain Deathmatch) with new
   textures, new geometry (Solaris halo/lance/shield, Lunaris crescent/glaives), new moves and new spell logic.
   It contains derived Clover Craft assets, so keep the repo private and do not redistribute it.
 * Unofficial fan project. Black Clover belongs to Yuki Tabata / Shueisha.
